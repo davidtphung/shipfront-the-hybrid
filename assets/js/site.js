@@ -93,7 +93,7 @@
   var failMailto = form.querySelector("[data-fail-mailto]");
   var honey = form.querySelector('input[name="_honey"]');
   var nextField = form.querySelector("[data-next]");
-  var ENDPOINT = "https://formsubmit.co/ajax/info@myshipfront.com";
+  var ENDPOINT = "https://formsubmit.co/ajax/davidtphung@nlt143.energy";
   var submitLabel = submitBtn ? submitBtn.textContent : "Submit";
   var sending = false;
 
@@ -242,9 +242,10 @@
       phone: values.phone,
       description: values.description,
       _replyto: values.email,
-      _subject: "Quote request: " + values.name,
+      _subject: "New Shipfront quote request: " + values.name,
       _template: "table",
       _captcha: "false",
+      _cc: "info@myshipfront.com",
       _honey: ""
     };
 
